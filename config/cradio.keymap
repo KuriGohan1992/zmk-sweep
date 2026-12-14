@@ -348,60 +348,6 @@
             tap-ms = <10>;
         };
 
-        kitty: kitty {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp K &kp I &kp RET>;
-            label = "KITTY";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        zen: zen {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp Z &kp E &kp RET>;
-            label = "ZEN";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        yazi: yazi {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp Y &kp A &kp RET>;
-            label = "YAZI";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        finder: finder {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp F &kp I &kp N &kp RET>;
-            label = "FINDER";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        settings: settings {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp S &kp Y &kp RET>;
-            label = "SETTINGS";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        music: music {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp M &kp U &kp RET>;
-            label = "MUSIC";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
         low_you: low_you {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -447,51 +393,6 @@
             tap-ms = <10>;
         };
 
-        vs_code: vs_code {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp V &kp S &kp RET>;
-            label = "VS_CODE";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        notes: notes {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp N &kp O &kp RET>;
-            label = "NOTES";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        cot_editor: cot_editor {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LG(SPACE) &kp C &kp O &kp RET>;
-            label = "COT_EDITOR";
-            wait-ms = <10>;
-            tap-ms = <10>;
-        };
-
-        next_song: next_song {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&music &kp LG(RIGHT) &kp LG(TAB)>;
-            label = "NEXT_SONG";
-            wait-ms = <30>;
-            tap-ms = <30>;
-        };
-
-        prev_song: prev_song {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&music &kp LG(LEFT) &kp LG(TAB)>;
-            label = "PREV_SONG";
-            wait-ms = <30>;
-            tap-ms = <30>;
-        };
-
         mendez_charl: mendez_charl {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -508,6 +409,13 @@
             label = "CHARL_MENDEZ";
             wait-ms = <1>;
             tap-ms = <1>;
+        };
+
+        elphelt_ult_right: elphelt_ult_right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp A &kp S &kp D &kp A &kp K>;
+            label = "ELPHELT_ULT_RIGHT";
         };
     };
 
@@ -543,28 +451,28 @@
 
         Mouse {
             bindings = <
-  &mt LG(W) LG(Q)  &kp LC(LA(D))  &kp PAGE_DOWN  &msc MOVE_Y(-16)  &msc MOVE_X(16)     &kp DOWN               &kp RIGHT           &mmv MOVE_UP     &kp LC(LG(F))    &mt DEL BACKSPACE
-  &mo 5            &mo 4          &mkp RCLK      &mkp LCLK         &kp LA(LC(H))       &kp LA(LC(L))          &mmv MOVE_LEFT      &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &kp LC(LA(C))
-  &kp LA(LC(Z))    &kp LA(LC(E))  &kp PAGE_UP    &msc MOVE_Y(16)   &msc MOVE_X(-16)    &kp UP                 &kp LEFT            &kp LA(LS(TAB))  &kp LA(TAB)      &kp LA(LC(ENTER))
-                                                 &to 0             &mt LEFT_GUI ESC    &mt RIGHT_SHIFT ENTER  &kp_tog LEFT_ALT 6
+  &mt (LG(W)) LG(Q)  &kp LC(LA(D))  &kp PAGE_DOWN  &msc (MOVE_Y(-16))  &msc MOVE_X(16)       &kp DOWN               &kp RIGHT           &mmv MOVE_UP     &kp LC(LG(F))    &mt DEL BACKSPACE
+  &mo 5              &mo 4          &mkp RCLK      &mkp LCLK           &kp LA(LC(H))         &kp LA(LC(L))          &mmv MOVE_LEFT      &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &kp LC(LA(C))
+  &kp LA(LC(Z))      &kp LA(LC(E))  &kp PAGE_UP    &msc MOVE_Y(16)     &msc (MOVE_X(-16))    &kp UP                 &kp LEFT            &kp LA(LS(TAB))  &kp LA(TAB)      &kp LA(LC(ENTER))
+                                                   &to 0               &mt LEFT_GUI ESC      &mt RIGHT_SHIFT ENTER  &kp_tog LEFT_ALT 6
             >;
         };
 
         Fast {
             bindings = <
-  &mt LG(W) LG(Q)  &kp LC(LA(D))  &kp PAGE_DOWN  &msc MOVE_Y(-40)  &msc MOVE_X(40)     &kp DOWN               &kp RIGHT           &mmv MOVE_Y(-5000)  &kp LC(LG(F))      &mt DEL BACKSPACE
-  &mo 5            &mo 4          &mkp RCLK      &mkp LCLK         &kp LA(LC(H))       &kp LA(LC(L))          &mmv MOVE_X(-5000)  &mmv MOVE_Y(5000)   &mmv MOVE_X(5000)  &kp LC(LA(C))
-  &kp LA(LC(Z))    &kp LA(LC(E))  &kp PAGE_UP    &msc MOVE_Y(40)   &msc MOVE_X(-40)    &kp UP                 &kp LEFT            &kp LA(LS(TAB))     &kp LA(TAB)        &kp LA(LC(ENTER))
-                                                 &to 0             &mt LEFT_GUI ESC    &mt RIGHT_SHIFT ENTER  &kp_tog LEFT_ALT 6
+  &mt (LG(W)) LG(Q)  &kp LC(LA(D))  &kp PAGE_DOWN  &msc (MOVE_Y(-40))  &msc MOVE_X(40)       &kp DOWN               &kp RIGHT             &mmv (MOVE_Y(-5000))  &kp LC(LG(F))      &mt DEL BACKSPACE
+  &mo 5              &mo 4          &mkp RCLK      &mkp LCLK           &kp LA(LC(H))         &kp LA(LC(L))          &mmv (MOVE_X(-5000))  &mmv MOVE_Y(5000)     &mmv MOVE_X(5000)  &kp LC(LA(C))
+  &kp LA(LC(Z))      &kp LA(LC(E))  &kp PAGE_UP    &msc MOVE_Y(40)     &msc (MOVE_X(-40))    &kp UP                 &kp LEFT              &kp LA(LS(TAB))       &kp LA(TAB)        &kp LA(LC(ENTER))
+                                                   &to 0               &mt LEFT_GUI ESC      &mt RIGHT_SHIFT ENTER  &kp_tog LEFT_ALT 6
             >;
         };
 
         Slow {
             bindings = <
-  &mt LG(W) LG(Q)  &kp LC(LA(D))  &kp PAGE_DOWN  &msc MOVE_Y(-4)  &msc MOVE_X(4)      &kp DOWN              &kp RIGHT           &mmv MOVE_Y(-400)  &kp LC(LG(F))     &mt DEL BACKSPACE
-  &mo 5            &mo 4          &mkp RCLK      &mkp LCLK        &kp LA(LC(H))       &kp LA(LC(L))         &mmv MOVE_X(-400)   &mmv MOVE_Y(400)   &mmv MOVE_X(400)  &kp LC(LA(C))
-  &kp LA(LC(Z))    &kp LA(LC(E))  &kp PAGE_UP    &msc MOVE_Y(4)   &msc MOVE_X(-4)     &kp UP                &kp LEFT            &kp LA(LS(TAB))    &kp LA(TAB)       &kp LA(LC(ENTER))
-                                                 &to 0            &mt LEFT_GUI ESC    &mt LEFT_SHIFT ENTER  &kp_tog LEFT_ALT 6
+  &mt (LG(W)) LG(Q)  &kp LC(LA(D))  &kp PAGE_DOWN  &msc (MOVE_Y(-4))  &msc MOVE_X(4)       &kp DOWN              &kp RIGHT            &mmv (MOVE_Y(-400))  &kp LC(LG(F))     &mt DEL BACKSPACE
+  &mo 5              &mo 4          &mkp RCLK      &mkp LCLK          &kp LA(LC(H))        &kp LA(LC(L))         &mmv (MOVE_X(-400))  &mmv MOVE_Y(400)     &mmv MOVE_X(400)  &kp LC(LA(C))
+  &kp LA(LC(Z))      &kp LA(LC(E))  &kp PAGE_UP    &msc MOVE_Y(4)     &msc (MOVE_X(-4))    &kp UP                &kp LEFT             &kp LA(LS(TAB))      &kp LA(TAB)       &kp LA(LC(ENTER))
+                                                   &to 0              &mt LEFT_GUI ESC     &mt LEFT_SHIFT ENTER  &kp_tog LEFT_ALT 6
             >;
         };
 
@@ -579,8 +487,8 @@
 
         Macros {
             bindings = <
-  &kp LA(LC(LG(L)))  &kp RG(RA(F5))  &vs_code    &cot_editor    &kp LA(LC(LG(S)))    &kp RG(DOWN)   &prev_song      &music          &next_song       &kp RG(UP)
-  &color_picker      &ss_save        &ss_copy    &kp LC(LG(T))  &kp LA(LC(LG(D)))    &settings      &finder         &yazi           &zen             &kitty
+  &kp LA(LC(LG(L)))  &kp RG(RA(F5))  &none       &none          &kp LA(LC(LG(S)))    &none          &none           &none           &none            &none
+  &color_picker      &ss_save        &ss_copy    &kp LC(LG(T))  &kp LA(LC(LG(D)))    &none          &none           &none           &none            &none
   &kp RG(RA(X))      &kp LG(N1)      &kp LG(N2)  &kp LG(N5)     &kp LA(LC(LG(R)))    &faith_wifi    &mobile_number  &student_email  &personal_email  &stein
                                                  &kp SPACE      &kp LG(BACKSPACE)    &mendez_charl  &charl_mendez
             >;
@@ -597,9 +505,9 @@
 
         GGST_arrow {
             bindings = <
-  &kp RG(Q)  &none  &kp BSPC  &kp LEFT   &kp TILDE    &kp BSLH   &kp INS        &none    &none     &kp O
-  &none      &none  &kp X     &kp DOWN   &kp UP       &kp RBKT   &kp DEL        &kp END  &kp HOME  &kp PAGE_UP
-  &kp LBKT   &none  &kp C     &kp RIGHT  &kp U        &none      &kp K          &kp I    &kp L     &none
+  &kp RG(Q)  &none  &kp BSPC  &kp LEFT   &kp TILDE    &kp BSLH   &kp INS        &elphelt_ult_left  &elphelt_ult_right  &kp O
+  &none      &none  &kp X     &kp DOWN   &kp UP       &kp RBKT   &kp DEL        &kp END            &kp HOME            &kp PAGE_UP
+  &kp LBKT   &none  &kp C     &kp RIGHT  &kp U        &none      &kp K          &kp I              &kp L               &none
                               &to 10     &kp N0       &kp ENTER  &kp PAGE_DOWN
             >;
         };
